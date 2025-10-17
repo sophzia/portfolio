@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sophia Feriguetti - Desenvolvedora Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>Sophia Feriguetti</h1>
+                <span class="nav-subtitle">Estudante em Desenvolvimento de Sistemas</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link"> Início🌸</li>
+                <li><a href="#about" class="nav-link"> Sobre💫</li>
+                <li><a href="#skills" class="nav-link"> Habilidades🧠</li>
+                <li><a href="#projects" class="nav-link"> Experiências🗂️</li>
+                <li><a href="#contact" class="nav-link"> Contato📲</li>
+               
+            </ul>
+
+            <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema"> 
+                <span class="theme-icone">🌸</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">Olá, eu sou <span class="highlight">Sophia Feriguetti!</span></h2>
+                <p class="hero-subtitle"> Desenvolvedora Web Full Stack</p>
+                <p class="hero-description">
+                    Desenvolvedora Iniciante em Desenvolvimento de Sistemas 
+                    Apaixonada por criar experiências visuais modernas e funcionais.
+                    Experiência em HTML5, CSS, JavaScript, Python e SQL
+                    Especializada em tecnologia como React, .Net e Kotlin.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary"> Ver Projetos </a>
+                    <a href="#contact" class="btn btn-secondary"> Entre em Contato</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-placeholder">
+                   <img src="sophia.png" class="sophia"></img>
+                </div>
+            </div>
+
+        </section>
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title"> Sobre mim</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Olá,meu nome é Sophia Feriguetti tenho 16 anos e estou cursando 2º do ensino médio e faço aprediz em Densenvolvimento de sistemas pela JLR e pelo Senai. Moro em Itatiaia - RJ.
+                        <p>Meu mundo na área de T.I começou esse ano em março de 2025.
+
+                        Eu sou uma pessoa criativa,comunicativa,responsável,lido bem trabalhando em time. Tenho interesse em Frontend e Design web. 
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-stats">
+                <div class="stat">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">Anos de Experiências</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">3+</span>
+                    <span class="stat-label">Anos de Experiências</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">10+</span>
+                    <span class="stat-label">Tecnologias</span>
+                </div>
+           </div>
+        </section>
+    
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2 class="section-title">Habilidades</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Frontend</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Vue.js</span>
+                            <span class="skill-tag">SCSS</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3> Backend</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Express</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">API REST</span>
+                            
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3> Ferramentas</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">MySQL Workbench</span>
+                            <span class="skill-tag">Webpack</span>
+                            <span class="skill-tag">PostMan</span>
+
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section">Meus projetos</h2>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                🦄
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Pokedex</h3>
+                            <p>Criação web de uma Pokedex (acesso a dados de Pokémons) integrado a API</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="project-link">
+                            <a href="#" class="project-link" target="_blank">Ver Demo</a>
+                            <a href="#" class="project-link" target="_blank">Ver Código</a>
+                        </div>
+
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                🌈
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>E-commerce</h3>
+                            <p>Plataforma completa com carrinho de compras, sistema de pagamento integrado
+                                e painel administrativo. Interface responsiva e otimizada para conversão.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                        </div>
+                        <div class="project-link">
+                            <a href="#" class="project-link" target="_blank">Ver Demo</a>
+                            <a href="#" class="project-link" target="_blank">Ver Código</a>
+                        </div>
+
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                🦋
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>E-commerce</h3>
+                            <p>Plataforma completa com carrinho de compras, sistema de pagamento integrado
+                                e painel administrativo. Interface responsiva e otimizada para conversão.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                        </div>
+                        <div class="project-link">
+                            <a href="#" class="project-link" target="_blank">Ver Demo</a>
+                            <a href="#" class="project-link" target="_blank">Ver Código</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="experience" class="experience">
+            <div class="container">
+                <h2 class="section-title">Experiência</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Desenvolvedora Frontend</h3>
+                            <h4>Digital Agency</h4>
+                            <span class="timeline-date"> 2021 - 2022</span>
+                            <p>Desenvolvimento de features para plataforma SaaS. Aprendizado intensivo em tecnologia</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Desenvolvedora Fullstack</h3>
+                            <h4>TechCorp Solutions</h4>
+                            <span class="timeline-date"> 2022 - Presente</span>
+                            <p>Desenvolvimento de features para plataforma SaaS. Aprendizado intensivo em tecnologia</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Desenvolvedora Fullstack</h3>
+                            <h4>TechCorp Solutions</h4>
+                            <span class="timeline-date"> 2022 - Presente</span>
+                            <p>Desenvolvimento de features para plataforma SaaS. Aprendizado intensivo em tecnologia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="contact">
+            <div class="contact-info">
+                <h3>Vamos trabalhar juntos!</h3>
+                <p>Estou sempre aberta a novas oportunidades e projetos interessantes. Entre em contato comigo para discutir projetos,
+                    oportunidades,etc.
+                </p>
+            </div>
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <span class="contact-icon">📲</span>
+                    <a href="mailto:sophiaferiguetti@gmail.com">sophiaferiguetti@gmail.com</a>
+                </div>
+            </div>
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <span class="contact-icon">👩‍💻</span>
+                    <a href="https://www.linkedin.com/in/anna-luiza-barbosa-">Linkedin</a>
+                </div>
+            </div>
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <span class="contact-icon">🐈‍⬛</span>
+                    <a href="https://github.com/annalubarbosa">GitHub</a>
+                </div>
+            </div>
+
+            <div class="contact-from">
+                <div class="form-group">
+                    <label for="name">Nome</label>
+                    <input type="text" id="name" name="name"></input>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="text" id="email" name="email"></input>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Mensagem</label>
+                    <input type="text" id="mensagem" name="mensagem"></input>
+                </div>
+                <button typr="submit" class="btn btn-primary">Enviar mensagem</button>
+            </div>
+        </section> 
+    </main>
+    <footer class="footer">
+        <div class="container"
+        <p>&copy; 2025 Sophia Feriguetti. Todos os direitos reservados.</p>
+        <p> Densenvolvimento com 💫 uando HTML, SCSSS e Javascript</p>
+        </div>
+    </footer>
+    <script scr="main.js"></script>
+</body>
+</html>
